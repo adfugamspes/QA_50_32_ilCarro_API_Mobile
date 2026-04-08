@@ -10,8 +10,8 @@ repositories {
 }
 
 dependencies {
-    implementation 'org.testng:testng:7.5'
-    implementation 'org.seleniumhq.selenium:selenium-java:3.141.59'
+    implementation 'org.seleniumhq.selenium:selenium-java:4.8.1'
+    implementation 'org.testng:testng:7.11.0'
 
     compileOnly 'org.projectlombok:lombok:1.18.28'
     annotationProcessor 'org.projectlombok:lombok:1.18.28'
@@ -19,9 +19,14 @@ dependencies {
     testAnnotationProcessor 'org.projectlombok:lombok:1.18.28'
 
     implementation 'io.rest-assured:rest-assured:4.5.1'
-    testImplementation 'com.fasterxml.jackson.core:jackson-databind:2.15.2'
+    implementation 'com.google.code.gson:gson:2.8.6'
 
-    implementation 'io.appium:java-client:7.6.0'
+    //https://mvnrepository.com/artifact/io.rest-assured/json-schema-validator
+    implementation("io.rest-assured:json-schema-validator:3.0.0")
+
+    implementation 'net.datafaker:datafaker:2.5.2'
+
+    implementation 'io.appium:java-client:9.2.2'
 }
 
 test {
