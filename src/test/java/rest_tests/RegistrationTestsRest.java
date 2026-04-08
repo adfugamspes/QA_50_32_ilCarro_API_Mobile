@@ -18,7 +18,7 @@ public class RegistrationTestsRest extends AuthenticationController {
     public void registrationPositiveTest() {
         int i = new Random().nextInt(1000);
         RegistrationBodyDto user = RegistrationBodyDto.builder()
-                .username("mailinglist" + i + "@gmail.com")
+                .username("mailinglist12345@gmail.com")
                 .password("Password!123")
                 .firstName("John")
                 .lastName("Snow")
